@@ -1,0 +1,15 @@
+services:
+  - type: worker
+    name: dental-ai-bot
+    env: python
+    region: oregon
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python src/telegram_main.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+    disk:
+      name: dental-data
+      mountPath: /data
+      sizeGB: 1

@@ -1,0 +1,78 @@
+# Environment variables
+.env
+.env.backup
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+
+# Database
+data/database/*.db
+data/database/*.db-*
+*.sqlite
+*.sqlite3
+
+# Uploads (don't commit user files)
+data/uploads/*
+!data/uploads/.gitkeep
+
+# Logs
+logs/*.log
+*.log
+
+# Vector DB (Qdrant Cloud - no local data)
+data/vector_db/*
+!data/vector_db/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.backup
+*.bak
+
+# Jupyter Notebooks (if any)
+.ipynb_checkpoints/
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+# Telegram specific
+*.session
+*.session-journal
+
+# Voice files
+*.ogg
+*.mp3
+*.wav
+
+
+# Ignore heavy / generated data
+data/knowledge_base/*
+data/fastembed_cache/*
+data/database/*.db
+logs/*.log
+
+# Keep folder structure
+!data/knowledge_base/.gitkeep
+!data/fastembed_cache/.gitkeep
+!data/database/.gitkeep
+!logs/.gitkeep
