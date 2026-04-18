@@ -4,19 +4,22 @@ A **production-ready AI-powered dental diagnostic assistant** delivered via Tele
 Dentists describe patient symptoms, upload radiographs, and receive structured provisional  
 diagnoses, differential diagnoses, and clinical recommendations — all powered by **free AI APIs**.
 
----
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+</div>
 
-# 🤖 Bot Interface
-
-## 🏠 Start Screen
+# Bot Interface
+## Start Screen
 **Overview**
 - New Patient / Old Patient session flow
 - Inline keyboard navigation
 - Role-aware session management
 
----
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+</div>
 
-## 📋 Active Session
+##  Active Session
 **Features**
 - Real-time symptom intake via text
 - Dental radiograph analysis (OPG, periapical, bitewing)
@@ -32,18 +35,22 @@ diagnoses, differential diagnoses, and clinical recommendations — all powered 
 - Clinical reasoning narrative
 - Recommendations and next steps
 
----
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+</div>
 
-## 📸 Image Analysis
+##  Image Analysis
 **Radiograph Upload Flow**
 - Upload image with or without a caption question
 - Intelligent question detection from caption keywords
 - Structured output: Image Findings → Answer → Clinical Reasoning → Recommendations
 - Automatic emoji-enhanced section formatting
 
----
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+</div>
 
-# 🧱 System Architecture
+#  System Architecture
 
 ## Layered Design
 
@@ -70,9 +77,11 @@ diagnoses, differential diagnoses, and clinical recommendations — all powered 
 
 > All AI inference uses free-tier Groq API. No OpenAI or paid services required.
 
----
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+</div>
 
-# ⚙️ Backend Stack
+#  Backend Stack
 - **python-telegram-bot** — Telegram bot framework
 - **Groq API** — LLM inference (Llama 3 / Mixtral)
 - **Groq Vision** — Dental radiograph analysis
@@ -82,11 +91,13 @@ diagnoses, differential diagnoses, and clinical recommendations — all powered 
 - **SQLAlchemy + SQLite** — Persistent storage
 - **Railway** — Cloud deployment
 
----
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+</div>
 
-# 🔄 Core Workflows
+#  Core Workflows
 
-## 💬 Symptom Diagnostic Flow
+##  Symptom Diagnostic Flow
 1. Dentist starts session (New / Old Patient)
 2. Describes patient symptoms via text or voice
 3. Follow-up detector classifies message type
@@ -101,9 +112,11 @@ diagnoses, differential diagnoses, and clinical recommendations — all powered 
 - Supporting Evidence
 - Recommended Tests / Next Steps
 
----
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+</div>
 
-## 📸 Image Analysis Flow
+##  Image Analysis Flow
 1. Dentist uploads radiograph (with optional caption)
 2. Caption scanned for question keywords
 3. If question detected → `analyze_dental_image_with_question()`
@@ -117,9 +130,11 @@ diagnoses, differential diagnoses, and clinical recommendations — all powered 
 - Clinical Reasoning
 - Recommendations
 
----
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+</div>
 
-## 📄 Final Diagnosis Flow
+##  Final Diagnosis Flow
 1. Dentist types `/final`
 2. All uploaded images + documents retrieved
 3. Documents extracted (PDF / DOCX / TXT)
@@ -127,9 +142,11 @@ diagnoses, differential diagnoses, and clinical recommendations — all powered 
 5. Final comprehensive diagnosis generated
 6. Sent as formatted multi-chunk message
 
----
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+</div>
 
-## ✅ End Session Flow
+##  End Session Flow
 1. Dentist clicks End Session button
 2. Full conversation history fetched
 3. All diagnoses compiled
@@ -137,9 +154,11 @@ diagnoses, differential diagnoses, and clinical recommendations — all powered 
 5. Summary formatted and saved to database
 6. Session closed, start keyboard shown
 
----
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+</div>
 
-# 🧠 AI Components
+#  AI Components
 
 ## Diagnostic Chain
 - Provisional diagnosis with RAG context injection
@@ -160,9 +179,11 @@ diagnoses, differential diagnoses, and clinical recommendations — all powered 
 - `format_for_telegram_hybrid()` — main entry point
 - ~3ms average processing time
 
----
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+</div>
 
-# 👤 Dentist Workflow
+#  Dentist Workflow
 1. Start bot → select New Patient or Old Patient
 2. Enter patient name / search existing patient
 3. Describe symptoms (text or voice)
@@ -171,18 +192,22 @@ diagnoses, differential diagnoses, and clinical recommendations — all powered 
 6. Type `/final` for comprehensive diagnosis
 7. Click End Session → receive clinical summary
 
----
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+</div>
 
-# 📊 Data Persistence
+#  Data Persistence
 - Patient records with mobile number lookup
 - Full conversation message history
 - Provisional and final diagnosis records
 - Uploaded file metadata + extracted analysis
 - Session summaries (LLM-generated + fallback)
 
----
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+</div>
 
-# ✨ Implemented Features
+#  Implemented Features
 - New and returning patient session management
 - Text symptom intake with follow-up detection
 - Voice message transcription (Groq Whisper)
@@ -196,18 +221,22 @@ diagnoses, differential diagnoses, and clinical recommendations — all powered 
 - Long message auto-splitting
 - Railway cloud deployment
 
----
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+</div>
 
-# 🚀 Planned Enhancements
+#  Planned Enhancements
 - Web dashboard for patient records
 - Multi-dentist / clinic support
 - CBCT and periapical specific analysis prompts
 - Export session as PDF report
 - WhatsApp bot interface
 
----
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+</div>
 
-# 🧪 Demo Scenario
+#  Demo Scenario
 1. Start bot → New Patient → enter name
 2. Type: *"Patient has pain on mastication, history of implants in 37-47"*
 3. Upload OPG radiograph with caption: *"Report any signs of peri-implantitis"*
@@ -216,9 +245,11 @@ diagnoses, differential diagnoses, and clinical recommendations — all powered 
 6. Type `/final` → comprehensive diagnosis from all inputs
 7. Click End Session → formatted clinical summary
 
----
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+</div>
 
-# 🛠️ Deployment
+#  Deployment
 
 ## Environment Variables
 ```env
@@ -242,7 +273,9 @@ python src/telegram_main.py
 - Nixpacks auto-detects Python + installs deps
 - Bot starts on `railway up`
 
----
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+</div>
 
 # 📌 Project Status
 - End-to-end Telegram bot with AI diagnostics
@@ -253,6 +286,3 @@ python src/telegram_main.py
 - Multi-clinic support (planned)
 
 ---
-
-# 📄 License
-MIT License
